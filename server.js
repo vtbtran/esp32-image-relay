@@ -9,8 +9,7 @@ app.use(express.text({ limit: '10mb' }));
 app.use(express.json({ limit: '10mb' }));
 
 // API Key ImgBB - Lay mien phi tai https://api.imgbb.com/
-// Dien vao bien moi truong IMGBB_API_KEY tren Railway
-const IMGBB_KEY = process.env.IMGBB_API_KEY || 'DIEN_API_KEY_IMGBB_VAO_DAY';
+const IMGBB_KEY = '6d207e02198a847aa98d0a2a901485a5';
 
 // ============================================================
 // POST /upload
